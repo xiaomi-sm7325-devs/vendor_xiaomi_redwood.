@@ -13331,6 +13331,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libdigital-dimming",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libdigital-dimming.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libdisplaydebug",
+                "libtinyxml2_1",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libdisp-aba",
     owner: "xiaomi",
     strip: {
@@ -13460,6 +13490,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdisplaydebug",
+                "libsdmutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -13524,8 +13555,10 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libdrm",
                 "libtinyxml2-v34",
+                "libdisplaydebug",
                 "libhidlbase",
                 "android.frameworks.sensorservice@1.0",
+                "libdmabufheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -16395,6 +16428,67 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libqdcm-algo",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqdcm-algo.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libdisplaydebug",
+                "libsdm-color",
+                "libbinder",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqdcm-json-mode-parser",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqdcm-json-mode-parser.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libdisplaydebug",
+                "libsdm-color",
+                "libbinder",
+                "libjsoncpp",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libqdcm-mode-parser",
     owner: "xiaomi",
     strip: {
@@ -17065,6 +17159,10 @@ cc_prebuilt_library_shared {
                 "libsdm-color",
                 "libdisplayskuutils",
                 "libtinyxml2_1",
+                "libtestutils",
+                "libcrypto",
+                "libssl",
+                "libbase",
                 "libc++",
                 "libc",
                 "libm",
@@ -17236,6 +17334,8 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2-v34",
                 "libsdmutils",
+                "libdrm",
+                "libdigital-dimming",
                 "libc++",
                 "libc",
                 "libm",
@@ -17829,6 +17929,30 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libtestutils",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtestutils.so",
+            ],
+            shared_libs: [
                 "libc++",
                 "libc",
                 "libm",
